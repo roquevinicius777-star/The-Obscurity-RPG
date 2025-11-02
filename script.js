@@ -2,7 +2,7 @@
 // Ficha_The_Obscurity - script.js
 // ===============================
 
-const API_URL = "https://the-obscurity-api.onrender.com";
+const API_URL = "https://the-obscurity-rpg.onrender.com";
 let token = localStorage.getItem("token");
 let username = localStorage.getItem("username");
 
@@ -249,3 +249,4 @@ if (bgCanvas) {
 
   animate();
 }
+
